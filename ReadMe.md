@@ -1,5 +1,15 @@
 # 💫 About Me:
-🔭 I’m currently looking for a position where i can improve myself and at the same time contribute to the company's success.<br>👯 I’m looking to collaborate on companies that provide me to learn new things and new challenges<br>🤝 I’m looking for help with improving scalable application development, advanced system design, and industry best practices.<br>🌱 I’m currently learning Machine Learning applications, backend development with FastAPI, and modern full-stack development practices.<br>💬 Ask me about Python, web development, and AI-based projects.<br>⚡ Fun fact: I enjoy turning real-world problems into practical software solutions and continuously exploring new technologies.
+👨‍💻 I’m a Software Developer experienced in backend development using Python, Django, Django REST Framework, and MySQL.
+
+🚀 I specialize in building secure and scalable REST APIs, implementing business logic, managing databases, optimizing SQL queries, and improving application performance.
+
+🔧 I work on authentication, exception handling, logging, debugging, and production support to build reliable applications.
+
+💻 I also have experience in frontend development, including API integration, UI enhancements, and bug fixes using HTML, CSS, JavaScript, React.js, and Bootstrap.
+
+🌱 I’m continuously learning new technologies and improving my skills in backend development, scalable applications, and modern software development practices.
+
+⚡ I enjoy solving complex problems and building reliable, maintainable software that delivers real-world value.
 
 
 ## 🌐 Socials:
